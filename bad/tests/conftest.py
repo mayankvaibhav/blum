@@ -4,8 +4,17 @@ import pytest
 from httpx import ASGITransport, AsyncClient
 from redis.exceptions import RedisError
 
+from app.core.config import get_settings
 from app.core.redis import get_redis_client
 from app.main import create_app
+
+
+@pytest.fixture(autouse=True, scope="session")
+def _require_non_production_env() -> None:
+    """Prevent pytest from ever running against a production environment."""
+    env = get_settings().APP_ENV.lower()
+    if env == "production":
+        raise RuntimeError("Refusing to run test suite when APP_ENV=production")
 
 
 @pytest.fixture(autouse=True, scope="function")

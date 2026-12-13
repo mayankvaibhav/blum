@@ -499,9 +499,6 @@ export default function HomePage() {
                       {style.description}
                     </p>
                   </div>
-                  <span className="font-mono text-mono-sm text-light-secondary">
-                    {style.countLabel}
-                  </span>
                 </a>
               ))}
             </div>
@@ -548,7 +545,7 @@ export default function HomePage() {
         </section>
 
         {/* 7. PERFORMANCE & STRATEGY INSIGHTS */}
-        <PerformanceInsightsSection />
+
 
         {/* 8. HOW IT WORKS */}
         <section
@@ -932,10 +929,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4 border-t border-light-primary">
-            <span className="font-body text-body-sm text-light-on-primary-container">
-              © 2026 ArthaQuant Technologies Pvt. Ltd. All rights reserved.
-            </span>
+          <div className="flex flex-col sm:flex-row items-center justify-end gap-4 pt-4 border-t border-light-primary">
             <span className="font-body text-body-sm text-light-on-primary-container">
               Mumbai, India • NSE / BSE Market Data
             </span>
