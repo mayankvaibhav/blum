@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python / Backend (bad/)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node / Next.js (blum/)
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Market data caches
+nifty50_data/
+research_cache/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
